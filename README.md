@@ -1,6 +1,6 @@
-# PortGuard
+# Santra
 
-A Next.js App Router tool for monitoring, protecting, auditing, and managing the security of your Ubuntu machine.
+A Next.js tool for monitoring, protecting, auditing, and managing the security of your Ubuntu machine.
 
 ## Features
 

@@ -1,6 +1,6 @@
 # PortGuard
 
-A Next.js App Router tool for inspecting applications listening on local TCP/UDP ports and terminating them with one single action.
+A Next.js App Router tool for monitoring, protecting, auditing, and managing the security of your Ubuntu machine.
 
 ## Features
 
